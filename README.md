@@ -1,6 +1,6 @@
-# 🌿 Green Garden - MERN Stack E-Commerce Application
+# IIVASHRAY- PET ADOPTION PLATFORM - MERN Stack E-Commerce Application
 
-Green Garden is a full-stack MERN application designed to provide an online platform for browsing and purchasing garden-related products. It includes user authentication, product management, cart functionality, and order management with a responsive UI.
+Pet Adoption Platform is a full-stack MERN application designed to provide an online platform for browsing and purchasing garden-related products. It includes user authentication, product management, cart functionality, and order management with a responsive UI.
 
 ---
 
@@ -68,8 +68,8 @@ green-garden-mern
 ### 1️⃣ Clone the Repository
 
 ```
-git clone https://github.com/manishpxl/green-garden-mern.git
-cd green-garden-mern
+git clone https://github.com/rahibhende-collab/jivashray.git
+cd jivashray
 ```
 
 ---
@@ -157,10 +157,10 @@ git push origin feature/your-feature-name
 
 ## 👨‍💻 Author
 
-**Manish Kumar**
+**Rahi Bhende**
 
-GitHub: https://github.com/manishpxl  
-LinkedIn: https://www.linkedin.com/in/manish-kumar-7b0535229/
+GitHub: https://github.com/rahibhende-collab  
+
 
 ---
 
