@@ -1,0 +1,195 @@
+/* ===============================
+   NAVBAR CONTAINER
+================================= */
+
+.top-navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:60px;
+    padding:0 22px;
+
+    background:linear-gradient(
+        to right,
+        #4caf50 0%,
+        #a5d6a7 40%,
+        #d7ccc8 70%,
+        #8d6e63 100%
+    );
+
+    color:white;
+    position:relative;
+    z-index:1000;
+}
+
+/* ===============================
+   BRAND
+================================= */
+
+.navbar-brand-text{
+    font-size:1.5rem;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+/* ===============================
+   RIGHT SECTION
+================================= */
+
+.navbar-right-section{
+    display:flex;
+    align-items:center;
+    gap:22px;
+}
+
+/* ===============================
+   NAV LINKS
+================================= */
+
+.navbar-nav-links{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.nav-link{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    font-size:0.95rem;
+    transition:all .2s ease;
+}
+
+.nav-link:hover{
+    opacity:.8;
+}
+
+.nav-link.active{
+    font-weight:600;
+}
+
+/* ===============================
+   USER BADGE
+================================= */
+
+.user-badge{
+    border:1px solid rgba(255,255,255,0.7);
+    border-radius:20px;
+    padding:5px 14px;
+    font-size:0.85rem;
+}
+
+/* ===============================
+   LOGOUT BUTTON
+================================= */
+
+.nav-logout-btn{
+    background:#f44336;
+    border:none;
+    padding:7px 16px;
+    border-radius:5px;
+    color:white;
+    font-weight:500;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.nav-logout-btn:hover{
+    background:#d32f2f;
+}
+
+/* ===============================
+   HAMBURGER
+================================= */
+
+.hamburger{
+    display:none;
+    cursor:pointer;
+}
+
+/* ===============================
+   MOBILE NAVBAR
+================================= */
+
+@media(max-width:900px){
+
+/* show hamburger */
+
+.hamburger{
+    display:block;
+}
+
+/* mobile menu container */
+
+.navbar-right-section{
+    position:fixed;
+    top:60px;
+    right:0;
+
+    width:260px;
+    height:calc(100vh - 60px);
+
+    background:white;
+
+    flex-direction:column;
+    align-items:flex-start;
+    padding:25px 22px;
+    gap:20px;
+
+    box-shadow:-3px 0 12px rgba(0,0,0,0.15);
+
+    transform:translateX(100%);
+    transition:transform .3s ease;
+}
+
+/* open state */
+
+.navbar-right-section.open{
+    transform:translateX(0);
+}
+
+/* vertical links */
+
+.navbar-nav-links{
+    flex-direction:column;
+    align-items:flex-start;
+    width:100%;
+    gap:16px;
+}
+
+/* link color for white bg */
+
+.nav-link{
+    color:#333;
+    font-size:0.96rem;
+}
+
+/* user badge */
+
+.user-badge{
+    color:#333;
+}
+
+/* logout button */
+
+.nav-logout-btn{
+    width:100%;
+}
+
+/* spacing */
+
+.navbar-right-section .user-badge{
+    margin-bottom:10px;
+}
+
+}
+
+.menu-backdrop{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+z-index:900;
+}

@@ -1,0 +1,115 @@
+.view-users-page {
+    background-color: #f4f7f6;
+    min-height: 100vh;
+}
+
+.view-users-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.view-users-header {
+    margin-bottom: 30px;
+}
+
+.view-users-header h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.view-users-header p {
+    color: #7f8c8d;
+    font-size: 16px;
+}
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.user-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.user-card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.user-avatar {
+    width: 50px;
+    height: 50px;
+    background-color: #e8f5e9;
+    color: #2ecc71;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.user-info h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+.user-role-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+    background-color: #3498db;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.user-detail-row {
+    display: flex;
+    align-items: center;
+    color: #555;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.user-detail-row svg {
+    margin-right: 10px;
+    color: #7f8c8d;
+}
+
+.no-data-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+    color: #95a5a6;
+}
+
+.no-data-icon {
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+.loading-spinner {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #2ecc71;
+}

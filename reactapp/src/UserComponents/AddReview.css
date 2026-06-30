@@ -1,0 +1,207 @@
+/* PAGE BACKGROUND */
+
+.user-page{
+    min-height:100vh;
+    background:#f5f7f6;
+    padding:40px 20px;
+}
+
+
+/* REVIEW CONTAINER */
+
+.review-form-container{
+    max-width:600px;
+    margin:40px auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+
+/* TITLE */
+
+.review-form-container h2{
+    color:#2e7d32;
+    text-align:center;
+    margin-bottom:5px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#777;
+    margin-bottom:30px;
+    font-size:0.95rem;
+}
+
+
+/* PLANT INFO */
+
+.review-animal-info{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:30px;
+    padding:15px;
+    background:#f1f8f1;
+    border-radius:8px;
+}
+
+.review-animal-info img{
+    width:60px;
+    height:60px;
+    object-fit:cover;
+    border-radius:6px;
+}
+
+.review-animal-info h3{
+    margin:0;
+    font-size:1.1rem;
+    color:#333;
+}
+
+.review-animal-info p{
+    margin:4px 0 0;
+    font-size:0.9rem;
+    color:#666;
+}
+
+
+/* FORM */
+
+.review-form{
+    display:flex;
+    flex-direction:column;
+}
+
+
+/* STAR RATING */
+
+.rating-group{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.rating-group label{
+    font-weight:600;
+    margin-bottom:10px;
+    color:#444;
+}
+
+.star-rating{
+    display:flex;
+    gap:10px;
+}
+
+.star-icon{
+    cursor:pointer;
+    color:#e0e0e0;
+    transition:0.2s;
+}
+
+.star-icon:hover{
+    transform:scale(1.1);
+}
+
+.star-icon.filled{
+    color:#ffc107;
+}
+
+
+/* TEXTAREA */
+
+.review-form .form-group{
+    margin-bottom:20px;
+    display:flex;
+    flex-direction:column;
+}
+
+.review-form label{
+    font-weight:500;
+    margin-bottom:8px;
+    color:#555;
+}
+
+.review-form textarea{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    font-size:0.95rem;
+}
+
+.review-form textarea:focus{
+    outline:none;
+    border-color:#2e7d32;
+}
+
+
+/* BUTTONS */
+
+.form-actions{
+    display:flex;
+    justify-content:flex-end;
+    gap:12px;
+    margin-top:10px;
+}
+
+.btn-submit,
+.btn-cancel{
+    padding:10px 22px;
+    border-radius:6px;
+    font-size:0.95rem;
+    cursor:pointer;
+}
+
+.btn-submit{
+    background:#2e7d32;
+    color:white;
+    border:none;
+}
+
+.btn-submit:hover{
+    background:#1b5e20;
+}
+
+.btn-cancel{
+    background:#f5f5f5;
+    border:1px solid #ddd;
+}
+
+.btn-cancel:hover{
+    background:#e0e0e0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width:768px){
+
+.review-form-container{
+    padding:30px 20px;
+}
+
+}
+
+@media (max-width:480px){
+
+.review-form-container{
+    padding:25px 18px;
+}
+
+.review-plant-info{
+    flex-direction:column;
+    text-align:center;
+}
+
+.form-actions{
+    flex-direction:column;
+}
+
+.btn-submit,
+.btn-cancel{
+    width:100%;
+}
+
+}

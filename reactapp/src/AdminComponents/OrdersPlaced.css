@@ -1,0 +1,328 @@
+/* ================= PAGE ================= */
+
+.orders-container{
+    padding:30px;
+    max-width:1400px;
+    margin:auto;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+.orders-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.orders-header h2{
+    color:#2e7d32;
+    margin:0;
+}
+
+/* ================= SEARCH ================= */
+
+.search-bar{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    background:white;
+    border:1px solid #ddd;
+    border-radius:6px;
+    padding:6px 10px;
+}
+
+.search-bar input{
+    border:none;
+    outline:none;
+    font-size:14px;
+    width:200px;
+}
+
+/* ================= TABLE ================= */
+
+.orders-table-wrapper{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.06);
+    overflow-x:auto;
+}
+
+.admin-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.admin-table th,
+.admin-table td{
+    padding:14px;
+    text-align:left;
+    border-bottom:1px solid #eee;
+    font-size:14px;
+}
+
+.admin-table th{
+    background:#f8f9fa;
+    font-weight:600;
+    color:#555;
+}
+
+.admin-table tr:hover{
+    background:#fafafa;
+}
+
+/* ================= TEXT ================= */
+
+.font-bold{
+    font-weight:600;
+}
+
+.text-green{
+    color:#2e7d32;
+}
+
+/* ================= STATUS ================= */
+
+.status-cell{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.status-select{
+    padding:6px 12px;
+    border-radius:20px;
+    border:1px solid #ddd;
+    font-size:13px;
+    cursor:pointer;
+    outline:none;
+}
+
+/* Status Colors */
+
+.status-select.delivered{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.status-select.pending{
+    background:#fff3e0;
+    color:#ef6c00;
+}
+
+.status-select.cancelled{
+    background:#ffebee;
+    color:#c62828;
+}
+
+.status-select.processing{
+    background:#e3f2fd;
+    color:#1565c0;
+}
+
+.status-select.shipped{
+    background:#f3e5f5;
+    color:#6a1b9a;
+}
+
+/* ================= ACTION BUTTON ================= */
+
+.action-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.btn-icon{
+    background:white;
+    border:1px solid #ddd;
+    border-radius:6px;
+    padding:6px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:all .2s;
+}
+
+.btn-icon:hover{
+    background:#e8f5e9;
+    border-color:#2e7d32;
+    color:#2e7d32;
+}
+
+/* ================= NO DATA ================= */
+
+.no-data{
+    text-align:center;
+    padding:30px !important;
+    color:#777;
+}
+
+/* ================= PAGINATION ================= */
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    margin-top:25px;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.pagination button{
+    padding:6px 12px;
+    border:1px solid #ddd;
+    background:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.pagination button:hover{
+    background:#2e7d32;
+    color:white;
+}
+
+.pagination .active{
+    background:#2e7d32;
+    color:white;
+    border-color:#2e7d32;
+}
+
+/* ================= MODAL ================= */
+
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:1000;
+}
+
+.modal-content{
+    background:white;
+    border-radius:10px;
+    width:90%;
+    max-width:600px;
+    max-height:90vh;
+    overflow:auto;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.user-modal{
+    max-width:400px;
+}
+
+.modal-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px;
+    border-bottom:1px solid #eee;
+}
+
+.modal-header h3{
+    margin:0;
+    color:#2e7d32;
+}
+
+.close-btn{
+    border:none;
+    background:none;
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* ================= ITEMS TABLE ================= */
+
+.items-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.items-table th,
+.items-table td{
+    padding:10px;
+    border-bottom:1px solid #eee;
+}
+
+.items-table th{
+    background:#f5f5f5;
+}
+
+/* ================= SHIPPING ================= */
+
+.shipping-info{
+    margin-top:15px;
+    background:#f9f9f9;
+    padding:12px;
+    border-radius:6px;
+}
+
+/* ================= USER DETAILS ================= */
+
+.user-details .detail-row{
+    display:flex;
+    margin-bottom:12px;
+}
+
+.user-details .label{
+    width:100px;
+    font-weight:600;
+}
+
+.user-details .value{
+    color:#333;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:768px){
+
+.orders-container{
+    padding:20px;
+}
+
+.search-bar input{
+    width:120px;
+}
+
+.admin-table th,
+.admin-table td{
+    padding:10px;
+    font-size:13px;
+}
+
+.modal-content{
+    width:95%;
+}
+
+}
+
+@media (max-width:500px){
+
+.orders-header{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.search-bar{
+    width:100%;
+}
+
+.search-bar input{
+    width:100%;
+}
+
+.admin-table{
+    font-size:12px;
+}
+
+.status-select{
+    font-size:12px;
+}
+
+}

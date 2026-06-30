@@ -1,0 +1,10 @@
+[
+  {
+    "id": "admin-id-001",
+    "username": "Admin",
+    "email": "admin@gmail.com",
+    "mobileNumber": "0000000000",
+    "password": "admin123",
+    "userRole": "admin"
+  }
+]

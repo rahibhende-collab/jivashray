@@ -1,0 +1,311 @@
+/* Page Container */
+.my-orders-container {
+    padding: 30px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Title */
+.my-orders-container h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* No Orders */
+.no-orders {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #eee;
+}
+
+/* Orders List */
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Order Card */
+.order-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.order-card:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fafafa;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-id {
+    font-weight: 600;
+    color: #444;
+}
+
+/* Body */
+.order-card-body {
+    padding: 20px;
+}
+
+.order-info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.order-total {
+    font-weight: 600;
+    color: #2e7d32;
+}
+
+/* Footer Buttons */
+.order-card-footer {
+    display: flex;
+    gap: 12px;
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    flex-wrap: wrap;
+}
+
+.order-card-footer button {
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+/* Buttons */
+
+.btn-view-items {
+    background: #1976d2;
+    color: white;
+}
+
+.btn-view-items:hover {
+    background: #125ea6;
+}
+
+.btn-track {
+    background: #f0f0f0;
+}
+
+.btn-track:hover {
+    background: #e2e2e2;
+}
+
+.btn-cancel-order {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.btn-cancel-order:hover {
+    background: #ffcdd2;
+}
+
+/* Status Badge */
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.status-badge.pending {
+    background: #fff3e0;
+    color: #ef6c00;
+}
+
+.status-badge.processing {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.status-badge.shipped {
+    background: #ede7f6;
+    color: #512da8;
+}
+
+.status-badge.delivered {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-badge.cancelled {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Modal */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-content {
+    background: white;
+    width: 95%;
+    max-width: 520px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Modal Header */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.close-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* Modal Body */
+
+.modal-body {
+    padding: 20px;
+}
+
+/* Order Item Row */
+
+.order-item-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.order-item-total {
+    margin-top: 15px;
+    text-align: right;
+    font-size: 18px;
+}
+
+/* Tracking */
+
+.tracking-modal {
+    max-width: 500px;
+}
+
+.tracking-steps {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.tracking-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.step-circle {
+    background: #eee;
+    border-radius: 50%;
+    padding: 6px;
+}
+
+.tracking-step.completed .step-circle {
+    background: #2e7d32;
+    color: white;
+}
+
+.step-label {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.step-line {
+    height: 3px;
+    background: #eee;
+    flex: 1;
+    margin-top: 10px;
+}
+
+.step-line.completed {
+    background: #2e7d32;
+}
+
+/* ============================= */
+/* Responsive */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+.order-card-body {
+    padding: 15px;
+}
+
+.order-info-row {
+    flex-direction: column;
+    gap: 4px;
+}
+
+.order-card-footer {
+    flex-direction: column;
+}
+
+.order-card-footer button {
+    width: 100%;
+}
+
+.tracking-steps {
+    flex-direction: column;
+    gap: 20px;
+}
+
+.step-line {
+    display: none;
+}
+
+}
+
+@media (max-width: 480px) {
+
+.my-orders-container h2 {
+    font-size: 22px;
+}
+
+.order-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+}

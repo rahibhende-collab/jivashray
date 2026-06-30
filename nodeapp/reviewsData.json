@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1777042622503",
+    "userId": "69eb8359913b87077d211f1e",
+    "animalId": "69eb72e3913b87077d211ec9",
+    "rating": 5,
+    "comment": "“Luna is a very cute and affectionate cat. She is healthy, well-behaved, and loves to play. A perfect pet for a loving home.”"
+  },
+  {
+    "id": "1777195004076",
+    "userId": "69edd75217e48576e0277098",
+    "animalId": "69eb72e3913b87077d211ec9",
+    "rating": 4,
+    "comment": "it is friendly nature. It is easy to handle and adapts well to its surroundings."
+  },
+  {
+    "id": "1777279161993",
+    "userId": "69ef1ffb50549a6c0d62dfce",
+    "animalId": "69eb71d3913b87077d211ec2",
+    "rating": 4,
+    "comment": "friendly"
+  },
+  {
+    "id": "1777394312907",
+    "userId": "69f0e1777003c0e834361dd4",
+    "animalId": "69eb71d3913b87077d211ec2",
+    "rating": 4,
+    "comment": "best well being"
+  },
+  {
+    "id": "1777722489168",
+    "userId": "69ec700c8ecdbd152971572d",
+    "animalId": "69edd12e17e48576e0277085",
+    "rating": 3,
+    "comment": "This bird is beautiful, active, and very friendly. It has bright feathers, a cheerful nature, and loves interacting with people. Birds like parrots and cockatiels are intelligent pets that bring joy and positive energy to the home."
+  }
+]
