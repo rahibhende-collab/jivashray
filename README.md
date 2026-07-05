@@ -32,7 +32,7 @@ Pet Adoption Platform is a full-stack MERN application designed to provide an on
 ## 📂 Project Structure
 
 ```
-green-garden-mern
+Jivashray
 │
 ├── frontend        # React frontend
 │   ├── src
