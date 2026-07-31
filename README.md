@@ -2,7 +2,7 @@
 
 Pet Adoption Platform is a full-stack MERN application designed to provide an online platform for browsing and purchasing garden-related products. It includes user authentication, product management, cart functionality, and order management with a responsive UI.
 
----
+------------------------------------------------------------------------------------
 
 ## 🚀 Tech Stack
 
