@@ -49,9 +49,9 @@ Jivashray
 └── README.md
 ```
 
----
+---------------------------------------------------------------------------------
 
-## ✨ Features
+## ✨ Features:
 
 - User Registration and Login
 - Secure Authentication (JWT)
@@ -61,9 +61,9 @@ Jivashray
 - Responsive UI
 - REST API Integration
 
----
+------------------------------------------------------------------------------------
 
-## 🌐 Deployment
+## 🌐 Deployment:
 
 Frontend can be deployed using **Vercel / Netlify** and backend using **Render / Railway** with **MongoDB Atlas** as the database.
 
@@ -96,7 +96,7 @@ git push origin feature/your-feature-name
 
 5. Open a Pull Request
 
----
+------------------------------------------------------------------------------------
 
 ## 👨‍💻 Author
 
@@ -105,14 +105,14 @@ git push origin feature/your-feature-name
 GitHub: https://github.com/rahibhende-collab  
 
 
----
+------------------------------------------------------------------------------------
 
-## ⭐ Support
+## ⭐ Support:
 
 If you found this project helpful, please consider giving it a **star ⭐ on GitHub**.
 
----
+------------------------------------------------------------------------------------
 
-## 📜 License
+## 📜 License:
 
 This project is open-source and available for learning and development purposes.
