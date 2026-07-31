@@ -27,7 +27,7 @@ Pet Adoption Platform is a full-stack MERN application designed to provide an on
 - Thunder Client
 - VS Code
 
----
+------------------------------------------------------------------------------------
 
 ## 📂 Project Structure
 
