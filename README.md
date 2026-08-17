@@ -1,6 +1,6 @@
 # JIVASHRAY- PET ADOPTION PLATFORM - MERN Stack E-Commerce Application
 
-Pet Adoption Platform is a full-stack MERN application designed to provide an online platform for browsing and purchasing garden-related products. It includes user authentication, product management, cart functionality, and order management with a responsive UI.
+Pet Adoption Platform is a full-stack MERN application designed to provide an online platform for browsing and purchasing pet-related products. It includes user authentication, product management, cart functionality, and order management with a responsive UI.
 
 ------------------------------------------------------------------------------------
 
