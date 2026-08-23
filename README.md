@@ -66,7 +66,7 @@ Jivashray
 
 Frontend can be deployed using **Vercel / Netlify** and backend using **Render / Railway** with **MongoDB Atlas** as the database.
 
----
+------------------------------------------------------------------------------------
 
 ## 🤝 Contributing
 
