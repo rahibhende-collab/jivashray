@@ -11,8 +11,7 @@ Pet Adoption Platform is a full-stack MERN application designed to provide an on
 - HTML5
 - CSS3
 - JavaScript
-- Axios
-
+  
 ### Backend
 - Node.js
 - Express.js
