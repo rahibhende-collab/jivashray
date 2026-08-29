@@ -1,8 +1,8 @@
-# JIVASHRAY- PET ADOPTION PLATFORM - MERN Stack E-Commerce Application
+## JIVASHRAY- PET ADOPTION PLATFORM - MERN Stack E-Commerce Application ##
 
-Pet Adoption Platform is a full-stack MERN application designed to provide an online platform for browsing and purchasing garden-related products. It includes user authentication, product management, cart functionality, and order management with a responsive UI.
+Pet Adoption Platform is a full-stack MERN application designed to provide an online platform for browsing and purchasing pet-related products. It includes user authentication, product management, cart functionality, and order management with a responsive UI.
 
----
+------------------------------------------------------------------------------------
 
 ## 🚀 Tech Stack
 
@@ -11,8 +11,7 @@ Pet Adoption Platform is a full-stack MERN application designed to provide an on
 - HTML5
 - CSS3
 - JavaScript
-- Axios
-
+  
 ### Backend
 - Node.js
 - Express.js
@@ -27,12 +26,12 @@ Pet Adoption Platform is a full-stack MERN application designed to provide an on
 - Thunder Client
 - VS Code
 
----
+------------------------------------------------------------------------------------
 
 ## 📂 Project Structure
 
 ```
-green-garden-mern
+Jivashray
 │
 ├── frontend        # React frontend
 │   ├── src
@@ -49,9 +48,9 @@ green-garden-mern
 └── README.md
 ```
 
----
+---------------------------------------------------------------------------------
 
-## ✨ Features
+## ✨ Features:
 
 - User Registration and Login
 - Secure Authentication (JWT)
@@ -61,70 +60,13 @@ green-garden-mern
 - Responsive UI
 - REST API Integration
 
----
+------------------------------------------------------------------------------------
 
-## ⚙️ Installation and Setup
-
-### 1️⃣ Clone the Repository
-
-```
-git clone https://github.com/rahibhende-collab/jivashray.git
-cd jivashray
-```
-
----
-
-### 2️⃣ Install Backend Dependencies
-
-```
-cd backend
-npm install
-npm start
-```
-
-Backend server will run on:
-
-```
-http://localhost:5000
-```
-
----
-
-### 3️⃣ Install Frontend Dependencies
-
-```
-cd frontend
-npm install
-npm start
-```
-
-Frontend will run on:
-
-```
-http://localhost:3000
-```
-
----
-
-## 🔐 Environment Variables
-
-Create a `.env` file inside the backend folder.
-
-Example:
-
-```
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-```
-
----
-
-## 🌐 Deployment
+## 🌐 Deployment:
 
 Frontend can be deployed using **Vercel / Netlify** and backend using **Render / Railway** with **MongoDB Atlas** as the database.
 
----
+------------------------------------------------------------------------------------
 
 ## 🤝 Contributing
 
@@ -153,7 +95,7 @@ git push origin feature/your-feature-name
 
 5. Open a Pull Request
 
----
+------------------------------------------------------------------------------------
 
 ## 👨‍💻 Author
 
@@ -162,14 +104,14 @@ git push origin feature/your-feature-name
 GitHub: https://github.com/rahibhende-collab  
 
 
----
+------------------------------------------------------------------------------------
 
-## ⭐ Support
+## ⭐ Support:
 
 If you found this project helpful, please consider giving it a **star ⭐ on GitHub**.
 
----
+------------------------------------------------------------------------------------
 
-## 📜 License
+## 📜 License:
 
 This project is open-source and available for learning and development purposes.
