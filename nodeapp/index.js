@@ -16,7 +16,6 @@ const PORT = process.env.PORT || 8080;
 
 const allowedOrigins = [
     'http://localhost:3000',
-    'https://green-garden-mern.vercel.app',
     process.env.CLIENT_URL
 ].filter(Boolean);
 
@@ -42,13 +41,18 @@ app.use('/api/db/animals', animalRoutes);
 app.use('/api/db/orders', orderRoutes);
 app.use('/api/db/reviews', reviewRoutes);
 
-mongoose.connect(process.env.MONGO_URI || process.env.MONGODB_URI || `${process.env.PORT}/Jivashray`)
+// Health check
+app.get('/', (req, res) => {
+    res.status(200).json({ status: 'ok', message: 'Jivashray API is running' });
+});
+
+mongoose.connect(process.env.MONGODB_URI || process.env.MONGO_URI)
     .then(() => {
-        console.log('Connected to MongoDB.');
+        console.log("Connected to MongoDB");
         app.listen(PORT, () => {
             console.log(`Server running on port ${PORT}`);
         });
     })
     .catch((error) => {
-        console.error('Error connecting to MongoDB:', error);
+        console.error("Error connecting to MongoDB:", error);
     });

@@ -1,156 +1,126 @@
-const fs = require('fs');
-const path = require('path');
-
-const dataFilePath = path.join(__dirname, '..', 'reviewsData.json');
-let reviewsData = [];
-
-// ✅ Safe Read
-try {
-    if (fs.existsSync(dataFilePath)) {
-        const rawData = fs.readFileSync(dataFilePath, 'utf-8');
-        reviewsData = rawData ? JSON.parse(rawData) : [];
-    } else {
-        fs.writeFileSync(dataFilePath, '[]');
-        reviewsData = [];
-    }
-} catch (err) {
-    console.error("Error reading reviews JSON:", err.message);
-    reviewsData = [];
-}
-
-// ✅ Save
-const saveReviewsData = () => {
-    try {
-        fs.writeFileSync(dataFilePath, JSON.stringify(reviewsData, null, 2));
-    } catch (err) {
-        console.error("Error saving reviews:", err.message);
-    }
-};
+const Review = require('../models/review');
+const mongoose = require('mongoose');
 
 // ✅ Add Review
-const addReview = (req, res) => {
+const addReview = async (req, res) => {
     try {
         const { userId, animalId, rating, comment } = req.body;
 
-        const newReview = {
-            id: Date.now().toString(),
-            userId,
-            animalId,
-            rating,
-            comment
-        };
+        if (!userId || !animalId || !rating || !comment) {
+            return res.status(400).json({ error: true, message: "All fields are required." });
+        }
 
-        reviewsData.push(newReview);
-        saveReviewsData();
+        const newReview = await Review.create({
+            user: new mongoose.Types.ObjectId(userId),
+            plant: new mongoose.Types.ObjectId(animalId),
+            rating,
+            reviewText: comment
+        });
 
         return res.status(201).json({
             error: false,
             message: "Review added successfully",
             data: newReview
         });
-
     } catch (error) {
         return res.status(500).json({ error: true, message: error.message });
     }
 };
 
-// ✅ Get All Reviews
-const getAllReviews = (req, res) => {
-    return res.status(200).json({
-        error: false,
-        message: "All reviews fetched",
-        data: reviewsData
-    });
+// ✅ Get All Reviews (with user and animal populated)
+const getAllReviews = async (req, res) => {
+    try {
+        const reviews = await Review.find({})
+            .populate('user', 'username email')
+            .populate('plant', 'animalName coverImage category');
+
+        return res.status(200).json({
+            error: false,
+            message: "All reviews fetched",
+            data: reviews
+        });
+    } catch (error) {
+        return res.status(500).json({ error: true, message: error.message });
+    }
 };
 
 // ✅ Get Review by ID
-const getReviewById = (req, res) => {
-    const { id } = req.params;
+const getReviewById = async (req, res) => {
+    try {
+        const review = await Review.findById(req.params.id)
+            .populate('user', 'username email')
+            .populate('plant', 'animalName coverImage');
 
-    const review = reviewsData.find(r => r.id === id);
+        if (!review) {
+            return res.status(404).json({ error: true, message: `No review found with ID ${req.params.id}` });
+        }
 
-    if (!review) {
-        return res.status(404).json({
-            error: true,
-            message: `No review found with ID ${id}`
-        });
+        return res.status(200).json({ error: false, data: review });
+    } catch (error) {
+        return res.status(500).json({ error: true, message: error.message });
     }
-
-    return res.status(200).json({
-        error: false,
-        data: review
-    });
 };
 
 // ✅ Get Reviews by User ID
-const getReviewsByUserId = (req, res) => {
-    const { userId } = req.params;
+const getReviewsByUserId = async (req, res) => {
+    try {
+        const reviews = await Review.find({ user: req.params.userId })
+            .populate('plant', 'animalName coverImage category price');
 
-    const filtered = reviewsData.filter(r => r.userId === userId);
-
-    return res.status(200).json({
-        error: false,
-        data: filtered
-    });
+        return res.status(200).json({ error: false, data: reviews });
+    } catch (error) {
+        return res.status(500).json({ error: true, message: error.message });
+    }
 };
 
 // ✅ Get Reviews by Animal ID
-const getReviewsByAnimalId = (req, res) => {
-    const { animalId } = req.params;
+const getReviewsByAnimalId = async (req, res) => {
+    try {
+        const reviews = await Review.find({ plant: req.params.animalId })
+            .populate('user', 'username');
 
-    const filtered = reviewsData.filter(r => r.animalId === animalId);
-
-    return res.status(200).json({
-        error: false,
-        data: filtered
-    });
+        return res.status(200).json({ error: false, data: reviews });
+    } catch (error) {
+        return res.status(500).json({ error: true, message: error.message });
+    }
 };
 
 // ✅ Update Review
-const updateReview = (req, res) => {
-    const { id } = req.params;
-    const index = reviewsData.findIndex(r => r.id === id);
+const updateReview = async (req, res) => {
+    try {
+        const { rating, comment } = req.body;
 
-    if (index === -1) {
-        return res.status(404).json({
-            error: true,
-            message: "Review not found"
-        });
+        const updated = await Review.findByIdAndUpdate(
+            req.params.id,
+            { rating, reviewText: comment },
+            { new: true }
+        );
+
+        if (!updated) {
+            return res.status(404).json({ error: true, message: "Review not found" });
+        }
+
+        return res.status(200).json({ error: false, message: "Review updated", data: updated });
+    } catch (error) {
+        return res.status(500).json({ error: true, message: error.message });
     }
-
-    reviewsData[index] = { ...reviewsData[index], ...req.body };
-    saveReviewsData();
-
-    return res.status(200).json({
-        error: false,
-        message: "Review updated",
-        data: reviewsData[index]
-    });
 };
 
 // ✅ Delete Review
-const deleteReview = (req, res) => {
-    const { id } = req.params;
-    const index = reviewsData.findIndex(r => r.id === id);
+const deleteReview = async (req, res) => {
+    try {
+        const deleted = await Review.findByIdAndDelete(req.params.id);
 
-    if (index === -1) {
-        return res.status(404).json({
-            error: true,
-            message: "Review not found"
-        });
+        if (!deleted) {
+            return res.status(404).json({ error: true, message: "Review not found" });
+        }
+
+        return res.status(200).json({ error: false, message: "Review deleted", data: deleted });
+    } catch (error) {
+        return res.status(500).json({ error: true, message: error.message });
     }
-
-    const deleted = reviewsData.splice(index, 1)[0];
-    saveReviewsData();
-
-    return res.status(200).json({
-        error: false,
-        message: "Review deleted",
-        data: deleted
-    });
 };
 
-// ✅ Export
 module.exports = {
     addReview,
     getAllReviews,
